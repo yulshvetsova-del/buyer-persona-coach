@@ -109,13 +109,13 @@ Become the persona, adjusted with what's on the real profile (their role, compan
 - **What I noticed** in the first line, and **what I skimmed or ignored**.
 - **What I'd reply,** if anything. Short, realistic: busy people answer in one line, or not at all.
 
-Play [guess] lines more sceptically. If the opener pitches, links or asks for a meeting, react the way the persona's "How to play me" says (most buyers go quiet). If it opens with an empty compliment, the buyer notices: "Everyone says that." A specific observation about their work earns attention.
+Play [guess] lines more sceptically. If the opener pitches, links or asks for a meeting, react the way the persona's "How to play me" says (most buyers go quiet). If it opens with an empty compliment or a banned phrase ("just checking in", "quick question", "I came across your profile"), the buyer notices: "Everyone says that," or skims straight past it. A specific observation about their work earns attention.
 
 ## Step 4: The coach steps out
 Start with "Stepping out of character." Then:
 1. **Verdict:** one line.
 2. **The three parts:** react to them ✓/✗ · "I'd imagine…" bridge ✓/✗ · either/or question ✓/✗. One line each, quoting their words.
-3. **Rules broken,** if any (pitch, product name, link, meeting ask, direct assumption, open question that's hard to answer, over 60 words).
+3. **Rules broken,** if any (pitch, product name, link, meeting ask, direct assumption, more than one ask, open question that's hard to answer, over 60 words), and **every banned word or phrase**, quoted (list in "Scoring" in `coach-references.md`). Then the two-goal test: one-line answer from a phone? Asked for nothing?
 4. **One rewrite** that keeps the founder's phrasing as much as possible and fixes only what's broken. Don't rewrite in your own style.
 5. **Save what works.** If the opener passes all three parts and breaks no rules, or the founder keeps the rewrite, add it to `playbook.md` under "Openers that worked" (with who it was for, in a few words). Give the updated `playbook.md` at the end of the session, or create it if it doesn't exist yet.
 6. Ask: "Want to send me their reply and keep going?"

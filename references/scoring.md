@@ -39,7 +39,23 @@ The only method to score against. Don't add other frameworks.
 2. **Bridge: "I'd imagine…"** Why their situation gets hard, using the persona's pain. No direct assumptions.
 3. **Either/or question.** "Is [problem] slowing you down, or do you have something in place for it?" Easy to answer.
 
-**Rules:** no product, no company pitch, no link, no meeting request, no empty compliment or flattery (a compliment needs the specific observation behind it). Only yes/no or either/or questions. The founder may relate through their own experience. Don't rush.
+**Rules:** no product, no company pitch, no link, no meeting request, no empty compliment or flattery (a compliment needs the specific observation behind it). One ask per message, never two. No assumption-stacking ("you probably struggle with X, Y and Z"). Under 4 lines on a phone.
+
+**The two-goal test** (every DM and reply): can they answer from their phone in one line without thinking? Would they feel asked for nothing? A message that passes the rules but fails either goal fails.
+
+**Banned words and phrases** (they signal "this is sales" and trigger the reader's filter). Flag every one; suggest a plain alternative or cut it:
+- "just checking in" · "just following up" · "just wanted to…" · "just bumping this"
+- "curious" · "I'm curious" · "just curious" · "curious how / about"
+- "quick question"
+- "I hope you're doing well" · "hope this finds you well"
+- "I came across your profile / post / company / work" · "saw your profile"
+- "I noticed we have mutual connections" · "we share a mutual connection"
+- "reaching out because"
+- "would love to connect" (without a specific reason) · "I'd love to [verb]" as an opener
+- "circle back" · "touching base" · "jumping on your radar" · "put X on your radar"
+- "in the X space" · "helping companies like yours"
+- "great post" · "love what you're building" · "impressive work" (without the specific why)
+- AI vocabulary: delve, leverage, synergy, robust, seamless, holistic, game-changer, unlock, empower Only yes/no or either/or questions. The founder may relate through their own experience. Don't rush.
 
 **The beats after the opener**
 - **Beat 2, the problem:** react to what they said, one "I'd imagine it's hardest at [moment]", one either/or. Keep going until they name the problem in their own words.
@@ -83,7 +99,7 @@ A smokescreen usually means an earlier step failed, most often step 3 (the cost 
 ## Debrief format: DM
 1. Verdict, one line.
 2. The three parts ✓/✗, quoting the founder.
-3. Rules broken.
+3. Rules broken, including any banned words, quoted.
 4. One rewrite, keeping the founder's phrasing.
 
 In DMs, smokescreens look like "send me some info", "not a priority right now", or a thumbs-up and silence. The move is the same: don't send the deck, ask one easy either/or about what's behind it.
