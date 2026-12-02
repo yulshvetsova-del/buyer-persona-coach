@@ -91,7 +91,7 @@ From everything gathered, write two sections yourself, then check them with the 
 ### Step 6: Quality gate (run silently before showing the persona)
 Check every point. If one fails, ask the one question that fixes it before moving on.
 1. **One buyer.** A single role who pays. Not "founders and managers", not a range of company sizes with different buyers inside it.
-2. **Findable.** Role + company type + situation are specific enough to search on LinkedIn.
+2. **Findable.** The founder could type it into LinkedIn search today: at least **one searchable title** (2–3 variants are better), a company type, and **one trigger visible from the outside** (a post, a hire, a funding round, a fund launch, a deal announced). "Decision-maker at a fund" fails. If the founder doesn't know the title, ask: "Who have you already spoken to on their side? What does their LinkedIn say?" If they've spoken to no one, mark the titles [guess] and put "check real titles" first in section 10. Don't pass this check without a title.
 3. **Not demographics only.** The persona has a trigger, a pain in their words and a cost of doing nothing. Two people with the same title and company size could still be different buyers; the problem is what defines this one.
 4. **Outcomes, not feelings.** Every pain links to a cost: a number or a concrete consequence (lost client, penalty, missed target), or is listed as a gap.
 5. **The buyer's language.** At least 3 phrases in the voice bank. If none are heard, say so and label them guess.
