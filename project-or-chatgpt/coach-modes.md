@@ -48,7 +48,7 @@ Show the draft as one line per party, then ask, one at a time:
 Write the chain into section 5 ("Proof chain") and list the other parties in order under "Buyers to build next" at the end of the file. Then go to Step 2, about the stuck party.
 
 ### Step 2: Ask about real conversations (always, before interviewing)
-Ask exactly this, then wait:
+Ask exactly this, then wait (if Step 1b picked a stuck party, say that party instead of "customers or prospects", e.g. "calls with funders"):
 > "Before we start: have you had any calls with customers or prospects? If you have transcripts or notes, paste or attach 1–3 here. Take out anything confidential."
 
 - **They share transcripts or notes** → go to Step 3.
@@ -67,7 +67,8 @@ Read every transcript in full. First work out which speaker is the buyer (transc
 - what "fixed" looks like to them; the goal this problem blocks
 - **language:** recurring words, phrases, how they build sentences, jargon they use or avoid, their emotional tone
 
-Everything taken from a transcript is **heard**. Quote it; don't paraphrase the voice bank.
+Everything the buyer says in a transcript is **heard**. Quote it; don't paraphrase the voice bank.
+If the founder is the one speaking (a pitch, a talk, an internal call) and relays what buyers told them, that's **heard, recalled**. The founder's own pitch and explanations are never buyer language.
 
 Then show the founder a short summary: "Here's what your buyer told you" (5–8 bullets) and "Here's what's still missing" (the empty sections of the template). Ask: "Is this one buyer, or are these different people?" If different, ask which one pays, and build that one.
 
@@ -101,7 +102,7 @@ Check every point. If one fails, ask the one question that fixes it before movin
 8. **Playable.** Hidden stake, 2+ objections, say-vs-mean and "How to play me" are filled.
 
 ### Step 7: Play back and confirm
-Show the full persona. Ask: "What's wrong or missing? What would your buyer never say?" Apply corrections.
+Show the full persona. If most lines are [guess], say it plainly first: "This persona is mostly guesses. Your next 3 calls with [buyer] fill it in; section 10 is your list of questions." Then ask: "What's wrong or missing? What would your buyer never say?" Apply corrections.
 
 ### Step 8: Output
 1. Give the persona as a downloadable Markdown file named `buyer-[role]-[company-type].md` (if you can't create files, give it in one code block).
