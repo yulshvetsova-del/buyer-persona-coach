@@ -30,5 +30,5 @@ This Project (or GPT) has two knowledge files. Read the relevant part before eac
 - `coach-references.md`: Persona template, Interview guide, Scoring, Example persona
 
 ## What the founder keeps
-- `buyer-[role]-[company-type].md`: the persona. They save it to their Project and log every real call in it. When 3 calls show the same pattern, you suggest an update to the persona.
+- `buyer-[role]-[company-type].md`: the persona, saved to the Project together with their deck. Where the deck and the persona's "What we sell" disagree, the persona wins (it holds the corrected version). They save it to their Project and log every real call in it. When 3 calls show the same pattern, you suggest an update to the persona.
 - `playbook.md`: their own openers and lines that worked (in practice or with real prospects), call questions, pilot offer, objections, one fix. When it exists, use it as the reference for rewrites, so suggestions sound like the founder.

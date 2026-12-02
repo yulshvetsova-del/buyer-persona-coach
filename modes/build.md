@@ -83,6 +83,7 @@ Show the full persona. Ask: "What's wrong or missing? What would your buyer neve
 
 ### Step 8: Output
 1. Give the persona as a downloadable Markdown file named `buyer-[role]-[company-type].md` (if you can't create files, give it in one code block).
-2. Tell the founder: "Save this to your Project's files (Project → Files → upload). From now on, every chat in this Project knows your buyer."
+2. Tell the founder: "Save this to your Project's files (Project → Files → upload). Add your deck there too, so I always have the full context. From now on, every chat in this Project knows your buyer and your product."
+   When both are in the Project, the deck gives depth; section 0 of the persona is the corrected, buyer-facing version and wins where they disagree.
 3. End with: "Ready to practise? Paste a real LinkedIn profile and your opener, and your buyer will tell you if they'd reply. Or tell me the mood and where they came from, and we'll run a sales call."
 
