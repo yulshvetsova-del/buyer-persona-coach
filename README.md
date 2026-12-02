@@ -21,7 +21,7 @@ After a real call, paste the transcript: it's logged in your persona, and once *
 ### Claude (web, desktop, mobile): any plan, including Free
 1. Download `buyer-persona-coach.zip` from the [Releases](../../releases) page. Keep it zipped. (If your Mac unzipped it: right-click the folder → Compress.)
 2. **Settings → Capabilities** → turn on **Code execution and file creation** (called **Create and edit files** in the newer layout).
-3. **Customize → Skills** → **+** → **Create skill** → **Upload a skill** → choose the zip.
+3. **Plugins** (left sidebar) → **Skills** → **New** → upload the zip. (In some versions this is **Customize → Skills → + → Create skill → Upload a skill**.)
 4. Create a Project called "Sales playbook". Start a chat in it, attach your deck and type **build my buyer**.
 5. When you get your `buyer-[role].md`, add it to the Project's files. Every chat in the Project now knows your buyer.
 
