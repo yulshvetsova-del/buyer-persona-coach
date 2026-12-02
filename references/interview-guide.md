@@ -53,6 +53,7 @@ Pick what fits. Skip anything the deck or transcripts already answered.
 - "Think of the one person who wanted this most. What's their title?"
 - "If you searched for them on LinkedIn right now, what would you type?"
 - "Who have you already spoken to on their side? What does their profile say?"
+- For consumers or riders: "Where did your last 10 customers come from?"
 - "What kind of company? How big? Revenue or stage?"
 - "Where are they based? Does it matter?"
 - "What's going on there right now? Growing, cutting, under pressure?"

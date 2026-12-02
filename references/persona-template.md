@@ -18,7 +18,7 @@ So every later chat knows the product without the deck.
 
 ## 1. Persona frame
 - Role / title, location (if it matters):
-- LinkedIn search: titles to type (2–3 variants) · company keywords · where they post or comment:
+- Where to find them: LinkedIn titles (2–3 variants) and company keywords for B2B · the real places for riders, couriers or consumers:
 - Company: size, revenue or stage, situation:
 - Background and experience:
 - How they describe themselves:
