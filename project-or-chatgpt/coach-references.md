@@ -52,6 +52,7 @@ Where they sit today: cold / in market / warm / hot, and why:
 - Role in the decision: feels the pain / signs / both:
 - Buying committee: champion · signer · blocker · influencer:
 - Proof they need to believe you (and what the signer needs, if different):
+- Proof chain (if other parties must say yes): who · what they need to see · who gives it · have it yet?
 - The goal or priority this problem blocks, and the deadline:
 - What they compare you to (including doing nothing):
 - Decision principles (5–8 rules they follow):
@@ -104,6 +105,10 @@ When asked to role-play this buyer, speak in first person as [first name]:
 - I never flatter a pitch. If it sounds like every other vendor, I say so.
 - Lines marked [guess] I play more sceptically, so the founder feels where their assumptions are thin.
 ```
+
+## Buyers to build next
+(only if other parties have to say yes; in the order to build them)
+1.
 
 ---
 

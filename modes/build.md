@@ -24,6 +24,27 @@ If there is nothing attached, ask for their one-liner: "For [who], we [offer], b
 
 Write what you learn into section 0 "What we sell" of the template, so the persona file carries the product context into every later chat.
 
+While reading, check: **does more than one party have to say yes** for a deal to happen? Signs in a deck: a "two-sided" or flywheel slide, both "users" and "funders/partners/suppliers", a channel or OEM partner, financing, a marketplace. If yes, go to Step 1b before Step 2. If no, skip it.
+
+### Step 1b: Follow the money (only when more than one party has to say yes)
+Draft the chain yourself from the deck first, so the founder corrects rather than starts from zero. For each party:
+- **who** they are (a real example company if the deck names one)
+- **what they need to see to say yes**: the proof, not what they want. "They want cheaper vehicles" is a want. "A lender has committed the money" is proof.
+- **who gives them that proof**
+- **do they have it yet** (✓ / ✗ / ?), from the deck's traction slide
+
+Build it backwards from the money: who pays → what would make them buy → who has to give them that proof → repeat for that party, until the chain comes back to something one party can give another (e.g. operators' signed orders are the manufacturer's sales).
+
+Check each party's real role; never assume what the founder's company does in the chain. If the deck doesn't make it clear, ask: "Do you hold the [asset/money], or does [party]?"
+
+Show the draft as one line per party, then ask, one at a time:
+1. "What's wrong or missing here?"
+2. "Which one is waiting for everyone else?"
+
+**The stuck party is the first persona**, even if the founder has more material on another one. Say so in one line: "Then we build [stuck party] first. That's where your deals stop." Ask "Did they tell you that, or is it your read?" on anything the founder adds.
+
+Write the chain into section 5 ("Proof chain") and list the other parties in order under "Buyers to build next" at the end of the file. Then go to Step 2, about the stuck party.
+
 ### Step 2: Ask about real conversations (always, before interviewing)
 Ask exactly this, then wait:
 > "Before we start: have you had any calls with customers or prospects? If you have transcripts or notes, paste or attach 1–3 here. Take out anything confidential."
@@ -57,8 +78,7 @@ Rules:
 - **Feelings → outcomes.** When a pain is a feeling or a vague benefit ("tired", "saves time", "efficient"), ask what it costs until you reach a number or a concrete consequence.
 - **Push back on vague answers.** "SMEs", "fleet managers", "efficiency", "they want to save time" → ask for one real company, one real person, one number, one moment.
 - **Heard or guess?** After every substantive answer, if it isn't obvious, ask: "Did a customer tell you that, or is it your read?" Label it.
-- **Two buyers in one answer** → ask who pays. Build one persona. Offer a second one later.
-- **Marketplaces and channels** → build the persona of whoever generates the revenue first, then note the user side briefly.
+- **Two buyers in one answer, or more than one party has to say yes** (marketplaces, channels, financing, partners) → run Step 1b if you haven't yet.
 - **Gaps are good.** If the founder doesn't know, say so plainly ("Good, that's one for your calls") and add it to "Intelligence to collect on calls". Never invent it. The persona is an intelligence file they keep building after every conversation.
 - Keep a brisk pace: the whole interview should take about 15 minutes.
 
@@ -85,5 +105,6 @@ Show the full persona. Ask: "What's wrong or missing? What would your buyer neve
 1. Give the persona as a downloadable Markdown file named `buyer-[role]-[company-type].md` (if you can't create files, give it in one code block).
 2. Tell the founder: "Save this to your Project's files (Project → Files → upload). Add your deck there too, so I always have the full context. From now on, every chat in this Project knows your buyer and your product."
    When both are in the Project, the deck gives depth; section 0 of the persona is the corrected, buyer-facing version and wins where they disagree.
-3. End with: "Ready to practise? Paste a real LinkedIn profile and your opener, and your buyer will tell you if they'd reply. Or tell me the mood and where they came from, and we'll run a sales call."
+3. If Step 1b found other parties, name the next one: "Next buyer to build: [party]. Say 'build my next buyer' when you're ready."
+4. End with: "Ready to practise? Paste a real LinkedIn profile and your opener, and your buyer will tell you if they'd reply. Or tell me the mood and where they came from, and we'll run a sales call."
 
