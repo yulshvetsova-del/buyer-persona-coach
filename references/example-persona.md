@@ -9,6 +9,13 @@ Synthetic buyer persona for a startup selling predictive maintenance software fo
 
 > In one sentence: Ingrid runs 250 buses on a public contract and lives in fear of the morning when too many of them don't start.
 
+## 0. What we sell
+- One-liner: For regional bus operators, we flag which buses will fail before they fail, because our model reads the workshop and telematics data they already have.
+- What they buy: a 20-bus pilot (8 weeks), then a per-bus annual licence
+- Proof today: one pilot with a city operator, missed trips down an estimated 30% (estimated)
+- Pricing and pilot terms: pilot €6k; licence not set yet
+- What buyers compare us to: the manufacturer's telematics portal, the workshop's spreadsheet, doing nothing
+
 ## 1. Persona frame
 - Role / title: Head of Operations, reports to the managing director [heard]
 - Company: regional bus operator, ~250 buses, ~600 staff, runs a 10-year public transport contract for a county authority [heard]

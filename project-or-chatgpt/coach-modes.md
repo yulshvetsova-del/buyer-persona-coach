@@ -24,6 +24,8 @@ When the founder shares a new transcript or call notes:
 If the founder attached a deck or pasted website text, read it first. Play back in 3 lines: who they sell to, what they offer, their proof. Ask them to correct anything wrong. Don't ask about anything the deck already answers.
 If there is nothing attached, ask for their one-liner: "For [who], we [offer], because of [proof]."
 
+Write what you learn into section 0 "What we sell" of the template, so the persona file carries the product context into every later chat.
+
 ### Step 2: Ask about real conversations (always, before interviewing)
 Ask exactly this, then wait:
 > "Before we start: have you had any calls with customers or prospects? If you have transcripts or notes, paste or attach 1–3 here. Take out anything confidential."

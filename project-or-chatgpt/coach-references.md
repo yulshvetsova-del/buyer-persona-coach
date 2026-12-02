@@ -10,6 +10,14 @@ Synthetic buyer persona for [founder's company] · Built from: [deck + N transcr
 
 > In one sentence: [who they are and the problem they live with, in their words]
 
+## 0. What we sell (the founder's company card)
+So every later chat knows the product without the deck.
+- One-liner: For [who], we [offer], because of [proof].
+- What they buy: product / service / pilot, and what's included
+- Proof today: customers, pilots, numbers (label estimates as estimated)
+- Pricing and pilot terms (or "not set yet")
+- What buyers compare us to:
+
 ## 1. Persona frame
 - Role / title, location (if it matters):
 - Company: size, revenue or stage, situation:
@@ -363,6 +371,13 @@ This example is invented to show the level of detail to aim for. It is not a rea
 Synthetic buyer persona for a startup selling predictive maintenance software for bus fleets · Built from: deck + 2 transcripts · Updated: 1 Dec 2026
 
 > In one sentence: Ingrid runs 250 buses on a public contract and lives in fear of the morning when too many of them don't start.
+
+## 0. What we sell
+- One-liner: For regional bus operators, we flag which buses will fail before they fail, because our model reads the workshop and telematics data they already have.
+- What they buy: a 20-bus pilot (8 weeks), then a per-bus annual licence
+- Proof today: one pilot with a city operator, missed trips down an estimated 30% (estimated)
+- Pricing and pilot terms: pilot €6k; licence not set yet
+- What buyers compare us to: the manufacturer's telematics portal, the workshop's spreadsheet, doing nothing
 
 ## 1. Persona frame
 - Role / title: Head of Operations, reports to the managing director [heard]

@@ -8,6 +8,14 @@ Synthetic buyer persona for [founder's company] · Built from: [deck + N transcr
 
 > In one sentence: [who they are and the problem they live with, in their words]
 
+## 0. What we sell (the founder's company card)
+So every later chat knows the product without the deck.
+- One-liner: For [who], we [offer], because of [proof].
+- What they buy: product / service / pilot, and what's included
+- Proof today: customers, pilots, numbers (label estimates as estimated)
+- Pricing and pilot terms (or "not set yet")
+- What buyers compare us to:
+
 ## 1. Persona frame
 - Role / title, location (if it matters):
 - Company: size, revenue or stage, situation:
