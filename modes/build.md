@@ -35,6 +35,8 @@ Draft the chain yourself from the deck first, so the founder corrects rather tha
 
 Build it backwards from the money: who pays → what would make them buy → who has to give them that proof → repeat for that party, until the chain comes back to something one party can give another (e.g. operators' signed orders are the manufacturer's sales).
 
+Only parties in the deal the founder sells belong in the chain. **The founder's own funding is not a buyer**: if they mention needing capital for their own fleet, stock or growth (equity, debt, asset finance for their own vehicles), say in one line "That's your own funding, so I'll keep it out of the buyer chain" and leave it out. A lender belongs in the chain only if it buys or uses what the founder sells (e.g. a funder paying for the founder's data).
+
 Check each party's real role; never assume what the founder's company does in the chain. If the deck doesn't make it clear, ask: "Do you hold the [asset/money], or does [party]?"
 
 Show the draft as one line per party, then ask, one at a time:
@@ -44,6 +46,8 @@ Show the draft as one line per party, then ask, one at a time:
 **The stuck party is the first persona**, even if the founder has more material on another one. Say so in one line: "Then we build [stuck party] first. That's where your deals stop." Ask "Did they tell you that, or is it your read?" on anything the founder adds.
 
 Write the chain into section 5 ("Proof chain") and list the other parties in order under "Buyers to build next" at the end of the file. Then go to Step 2, about the stuck party.
+
+**From here on, every question is about the stuck party.** If the founder volunteers facts about the other parties, note them in one line under "Buyers to build next" and come back to the stuck party.
 
 ### Step 2: Ask about real conversations (always, before interviewing)
 Ask exactly this, then wait (if Step 1b picked a stuck party, say that party instead of "customers or prospects", e.g. "calls with funders"):
